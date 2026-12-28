@@ -24,21 +24,39 @@ if (o.help || !o.url || !o.model) { console.log(HELP); process.exit(o.help ? 0 :
 if (Boolean(o.articles) !== Boolean(o.questions)) { console.error('Give both --articles and --questions, or neither.'); process.exit(2) }
 const now = Number(o.bar)
 if (!(now > 0 && now < 1)) { console.error('--bar is a number between 0 and 1'); process.exit(2) }
-const read = (f, d) => JSON.parse(fs.readFileSync(f || path.join(import.meta.dirname, 'data', d), 'utf8'))
+const stop = (text, code = 2) => { console.error(text); process.exit(code) }
+const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f || path.join(import.meta.dirname, 'data', d), 'utf8')) } catch (e) { stop(`Could not read ${f}: ${e.message}`) } }
+const filled = (v) => typeof v === 'string' && v.trim() !== ''
 const articles = read(o.articles, 'articles.json'), { asked, uncovered } = read(o.questions, 'questions.json')
-for (const a of asked) if (!articles[a.article]) { console.error(`"${a.q}" points at article ${a.article}, which is not in the file`); process.exit(2) }
+if (!Array.isArray(articles) || !articles.length) stop('The articles file should be a list: [{ "question": "", "answer": "" }]')
+articles.forEach((a, i) => { if (!filled(a?.question) || !filled(a?.answer)) stop(`Article ${i} needs a "question" and an "answer", both text. It has: ${Object.keys(a ?? {}).join(', ') || 'nothing'}`) })
+for (const [name, l] of [['asked', asked], ['uncovered', uncovered]]) {
+  if (!Array.isArray(l) || !l.length) stop(`The questions file needs a non-empty "${name}" list`)
+  l.forEach((q, i) => { if (!filled(q?.q)) stop(`"${name}" question ${i} has no text in "q"`) })
+}
+for (const a of asked) if (!articles[a.article]) stop(`"${a.q}" points at article ${a.article}, which is not in the file`)
+const key = o['key-env'] ? process.env[o['key-env']] : ''
+if (o['key-env'] && !key) stop(`${o['key-env']} is not set`)
+const safe = (t) => (key ? String(t).replaceAll(key, '***') : String(t))
 
-async function embed(texts) {
+const send = (input) => fetch(o.url.replace(/\/$/, '') + '/embeddings', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(key && { Authorization: `Bearer ${key}` }) }, body: JSON.stringify({ model: o.model, input }) }).catch((e) => stop(`Could not reach ${o.url}: ${safe(e.cause?.code || e.message)}`, 1))
+async function embed(texts, name) {
   const out = []
   for (let i = 0; i < texts.length; i += 16) {
-    const r = await fetch(o.url.replace(/\/$/, '') + '/embeddings', { method: 'POST', headers: { 'Content-Type': 'application/json', ...(o['key-env'] && { Authorization: `Bearer ${process.env[o['key-env']]}` }) }, body: JSON.stringify({ model: o.model, input: texts.slice(i, i + 16) }) }).catch((e) => { console.error(`Could not reach ${o.url}: ${e.cause?.code || e.message}`); process.exit(1) })
-    if (!r.ok) { console.error(`The endpoint answered ${r.status}: ${(await r.text()).slice(0, 300)}`); process.exit(1) }
-    out.push(...(await r.json()).data.sort((a, b) => a.index - b.index).map((d) => { const n = Math.hypot(...d.embedding); return d.embedding.map((x) => x / n) }))
+    const batch = texts.slice(i, i + 16), r = await send(batch), text = await r.text()
+    if (!r.ok) {
+      // Find the one it refused: usually a text longer than the model takes.
+      if (r.status === 400 || r.status === 413 || r.status === 500) for (let k = 0; k < batch.length; k++) { const one = await send([batch[k]]); if (!one.ok) stop(`The endpoint refused ${name(i + k)}, ${batch[k].length} characters long (${one.status}): ${safe((await one.text()).slice(0, 300))}\nIf it is too long for the model, cut it or split it into parts, the way your bot stores it.`, 1) }
+      stop(`The endpoint answered ${r.status}: ${safe(text.slice(0, 300))}`, 1)
+    }
+    let data; try { data = JSON.parse(text).data } catch {}
+    if (!Array.isArray(data) || data.length !== batch.length || !data.every((d) => Array.isArray(d.embedding) && d.embedding.length)) stop(`${o.url}/embeddings did not answer like the OpenAI API. Does the address need /v1 at the end? It said: ${safe(text.slice(0, 200))}`, 1)
+    out.push(...data.sort((a, b) => a.index - b.index).map((d) => { const n = Math.hypot(...d.embedding); return d.embedding.map((x) => x / n) }))
   }
   return out
 }
-const A = await embed(articles.map((a) => `${o['article-prefix']}${a.question}\n\n${a.answer}`))
-const all = [...asked, ...uncovered], V = await embed(all.map((q) => o['query-prefix'] + q.q))
+const A = await embed(articles.map((a) => `${o['article-prefix']}${a.question}\n\n${a.answer}`), (i) => `article ${i}, "${articles[i].question}"`)
+const all = [...asked, ...uncovered], V = await embed(all.map((q) => o['query-prefix'] + q.q), (i) => `the question "${all[i].q}"`)
 const rows = all.map((q, i) => {
   const s = A.map((a) => a.reduce((t, x, k) => t + x * V[i][k], 0)), order = s.map((_, k) => k).sort((a, b) => s[b] - s[a])
   return { ...q, covered: i < asked.length, best: order[0], score: s[order[0]], rank: q.article === undefined ? null : order.indexOf(q.article) + 1 }
