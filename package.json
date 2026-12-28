@@ -1,6 +1,6 @@
 {
   "name": "match-bar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Which match bar fits your embedding model?",
   "type": "module",
   "bin": { "match-bar": "match-bar.mjs" },
