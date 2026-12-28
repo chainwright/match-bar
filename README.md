@@ -21,6 +21,8 @@ The second bar for each model is the one with the largest gap between the share 
 
 It won't fix everything. The HTTPS question above beats 0.60 as well, and a kept question may still lead with the wrong article: mxbai put the right one first for 109 of 144.
 
+Don't expect the bar to make a small model honest, either. We took the 46 uncovered GitHub questions that clear 0.45 with mxbai and gave them to llama3.2 3B with a support widget's instructions: answer only from the articles, otherwise say you don't know. At 0.45 it answered 32 of them anyway. At 0.60 it was told that nothing matched closely for 35 of the 46, and it still answered 25.
+
 ## Find yours
 
 Point it at any OpenAI-compatible endpoint. Without files of your own it runs our articles and questions:
