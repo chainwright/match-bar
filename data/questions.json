@@ -1,0 +1,1110 @@
+{
+ "asked": [
+  {
+   "q": "Why is GitHub forcing my account to turn on a second login step?",
+   "article": 0,
+   "kind": "direct"
+  },
+  {
+   "q": "why am I being forced into this?",
+   "article": 0,
+   "kind": "loose"
+  },
+  {
+   "q": "I published a package last month and now a banner says I must add an extra sign-in step by a deadline. I never asked for this, so why was my account picked?",
+   "article": 0,
+   "kind": "story"
+  },
+  {
+   "q": "What exactly is 2FA on GitHub and how does it protect my account?",
+   "article": 1,
+   "kind": "direct"
+  },
+  {
+   "q": "what's this second code thing for?",
+   "article": 1,
+   "kind": "loose"
+  },
+  {
+   "q": "A coworker told me my password alone isn't enough to keep intruders out of my account. I'd like to understand how the extra code idea works before I decide anything.",
+   "article": 1,
+   "kind": "story"
+  },
+  {
+   "q": "Now that 2FA is on, what will I be asked for each time I log in on the website?",
+   "article": 2,
+   "kind": "direct"
+  },
+  {
+   "q": "signing in asks for more now, normal?",
+   "article": 2,
+   "kind": "loose"
+  },
+  {
+   "q": "I turned on the extra security a few weeks ago and today GitHub is asking me to confirm it again inside my open session. I'm not sure what this checkup is or what happens if I ignore it.",
+   "article": 2,
+   "kind": "story"
+  },
+  {
+   "q": "How can I move my GitHub codes to a different authenticator app without turning 2FA off?",
+   "article": 3,
+   "kind": "direct"
+  },
+  {
+   "q": "new phone number, how do I swap it?",
+   "article": 3,
+   "kind": "loose"
+  },
+  {
+   "q": "I'm switching mobile carriers and the number that receives my login texts will stop working on Friday. I want to point things at the new number without switching the protection off and losing my organization access.",
+   "article": 3,
+   "kind": "story"
+  },
+  {
+   "q": "What backup options should I set up in advance in case I lose my authenticator?",
+   "article": 4,
+   "kind": "direct"
+  },
+  {
+   "q": "how do I avoid getting locked out later?",
+   "article": 4,
+   "kind": "loose"
+  },
+  {
+   "q": "A friend dropped their phone in a lake and lost their account for good. Mine still works fine, so I want to put some safety nets in place now.",
+   "article": 4,
+   "kind": "story"
+  },
+  {
+   "q": "How do I turn on 2FA for the first time using an authenticator app?",
+   "article": 5,
+   "kind": "direct"
+  },
+  {
+   "q": "how do I add extra login protection?",
+   "article": 5,
+   "kind": "loose"
+  },
+  {
+   "q": "My account only has a password and I want something on my phone to approve sign-ins too. I've never set anything like this up and don't know where to start.",
+   "article": 5,
+   "kind": "story"
+  },
+  {
+   "q": "Does GitHub send login codes by text message to phone numbers in my country?",
+   "article": 6,
+   "kind": "direct"
+  },
+  {
+   "q": "texts don't work where I live?",
+   "article": 6,
+   "kind": "loose"
+  },
+  {
+   "q": "I moved abroad and tried to enter my local mobile number for login codes, but my country isn't in the dropdown. Is it simply not available here?",
+   "article": 6,
+   "kind": "story"
+  },
+  {
+   "q": "How do I switch off 2FA on my personal account, and what will I lose if I do?",
+   "article": 7,
+   "kind": "direct"
+  },
+  {
+   "q": "can I just turn the codes off?",
+   "article": 7,
+   "kind": "loose"
+  },
+  {
+   "q": "Entering a code every time has become a nuisance on my hobby account. I want to go back to only a password, but I'm in a couple of organizations and worry about what happens.",
+   "article": 7,
+   "kind": "story"
+  },
+  {
+   "q": "I lost my authenticator device, so how can I get back into my account?",
+   "article": 8,
+   "kind": "direct"
+  },
+  {
+   "q": "lost my phone, locked out, help",
+   "article": 8,
+   "kind": "loose"
+  },
+  {
+   "q": "My phone was stolen on the train and it held the app that made my login numbers. I still know my password but can't get past the second screen.",
+   "article": 8,
+   "kind": "story"
+  },
+  {
+   "q": "Why does GitHub keep saying my two-factor code failed when I type it from my app?",
+   "article": 9,
+   "kind": "direct"
+  },
+  {
+   "q": "code always says wrong, why?",
+   "article": 9,
+   "kind": "loose"
+  },
+  {
+   "q": "I have my phone right here and type the six digits as soon as they appear, but the site rejects them every time. This started after I flew across several time zones and fiddled with my clock.",
+   "article": 9,
+   "kind": "story"
+  },
+  {
+   "q": "What are the minimum length and character rules for a GitHub password?",
+   "article": 10,
+   "kind": "direct"
+  },
+  {
+   "q": "why is my new password rejected as weak?",
+   "article": 10,
+   "kind": "loose"
+  },
+  {
+   "q": "I tried to set my login secret to my dog's name plus a digit and the form refused it. I'd like to know what would be accepted and actually hard to guess.",
+   "article": 10,
+   "kind": "story"
+  },
+  {
+   "q": "How do I create a token to use instead of my password for command line and API access?",
+   "article": 11,
+   "kind": "direct"
+  },
+  {
+   "q": "git won't take my password in terminal",
+   "article": 11,
+   "kind": "loose"
+  },
+  {
+   "q": "I wrote a small script that calls the GitHub API from my laptop. It needs some credential with limited permissions, and I don't want to put my real password in it.",
+   "article": 11,
+   "kind": "story"
+  },
+  {
+   "q": "What steps can I take to stop someone else from getting into my GitHub account?",
+   "article": 12,
+   "kind": "direct"
+  },
+  {
+   "q": "how do I keep hackers out?",
+   "article": 12,
+   "kind": "loose"
+  },
+  {
+   "q": "Several people in my developer group had their accounts taken over this month. Nothing has happened to mine yet, and I want a checklist to keep it that way.",
+   "article": 12,
+   "kind": "story"
+  },
+  {
+   "q": "How do I purge a committed API key from my repository's entire history?",
+   "article": 13,
+   "kind": "direct"
+  },
+  {
+   "q": "committed a secret, need it gone",
+   "article": 13,
+   "kind": "loose"
+  },
+  {
+   "q": "I accidentally pushed a config file containing our database password last week. Deleting it in a new commit didn't help because it still shows up in older ones.",
+   "article": 13,
+   "kind": "story"
+  },
+  {
+   "q": "Where can I see a record of recent actions taken on my account, with dates and IP addresses?",
+   "article": 14,
+   "kind": "direct"
+  },
+  {
+   "q": "who did what on my account?",
+   "article": 14,
+   "kind": "loose"
+  },
+  {
+   "q": "A repository setting changed and I don't remember touching it. I want to look back through the history of account activity to find when it happened and from where.",
+   "article": 14,
+   "kind": "story"
+  },
+  {
+   "q": "How can I quickly revoke all my tokens and SSH keys after a laptop is compromised?",
+   "article": 15,
+   "kind": "direct"
+  },
+  {
+   "q": "think I've been hacked, kill all access",
+   "article": 15,
+   "kind": "loose"
+  },
+  {
+   "q": "Malware was found on my work machine, which had several keys and tokens saved on it. I need to cut off every one of them right away.",
+   "article": 15,
+   "kind": "story"
+  },
+  {
+   "q": "How do I flip between my work and personal GitHub logins in the browser without signing out?",
+   "article": 16,
+   "kind": "direct"
+  },
+  {
+   "q": "quick way to jump between two logins?",
+   "article": 16,
+   "kind": "loose"
+  },
+  {
+   "q": "I signed into both my logins on the same laptop yesterday. Now I just want to hop from one to the other without retyping passwords.",
+   "article": 16,
+   "kind": "story"
+  },
+  {
+   "q": "Why do GitHub tokens expire or get revoked automatically?",
+   "article": 17,
+   "kind": "direct"
+  },
+  {
+   "q": "my token just stopped working, why?",
+   "article": 17,
+   "kind": "loose"
+  },
+  {
+   "q": "A nightly job that had run for a year suddenly failed with bad credentials. Nobody deleted the access string it uses, so I want to know what could have invalidated it.",
+   "article": 17,
+   "kind": "story"
+  },
+  {
+   "q": "Why is GitHub emailing me a verification code when I log in from a new computer?",
+   "article": 18,
+   "kind": "direct"
+  },
+  {
+   "q": "emailed a code on new laptop?",
+   "article": 18,
+   "kind": "loose"
+  },
+  {
+   "q": "I tried logging in from a library computer and it asked for a number sent to my inbox. I don't have the extra login step enabled, so I was surprised.",
+   "article": 18,
+   "kind": "story"
+  },
+  {
+   "q": "How do I see which browsers and devices are currently logged in to my account and sign them out?",
+   "article": 19,
+   "kind": "direct"
+  },
+  {
+   "q": "still logged in somewhere else?",
+   "article": 19,
+   "kind": "loose"
+  },
+  {
+   "q": "I used a shared computer at a conference and left without logging out. I want to end that login from home.",
+   "article": 19,
+   "kind": "story"
+  },
+  {
+   "q": "How do I add, rename, or remove the passkeys registered to my account?",
+   "article": 20,
+   "kind": "direct"
+  },
+  {
+   "q": "how to delete an old passkey?",
+   "article": 20,
+   "kind": "loose"
+  },
+  {
+   "q": "My security settings list a fingerprint login for a tablet I sold last month. I want to clear it out and set one up on the replacement.",
+   "article": 20,
+   "kind": "story"
+  },
+  {
+   "q": "Can I log in to GitHub with a passkey instead of typing my password and 2FA code?",
+   "article": 21,
+   "kind": "direct"
+  },
+  {
+   "q": "can I log in with my fingerprint?",
+   "article": 21,
+   "kind": "loose"
+  },
+  {
+   "q": "The login page showed a button offering to use my face or screen lock. I'd like to know how that works and whether it lets me skip the password.",
+   "article": 21,
+   "kind": "story"
+  },
+  {
+   "q": "What does \"Host key verification failed\" mean when I try to clone over SSH?",
+   "article": 22,
+   "kind": "direct"
+  },
+  {
+   "q": "says it can't verify the host",
+   "article": 22,
+   "kind": "loose"
+  },
+  {
+   "q": "On a fresh build server, my clone stops with a warning that the remote machine's identity can't be trusted. It works fine on my laptop.",
+   "article": 22,
+   "kind": "story"
+  },
+  {
+   "q": "Why do I get \"Permission denied (publickey)\" when pushing over SSH?",
+   "article": 23,
+   "kind": "direct"
+  },
+  {
+   "q": "push says permission denied publickey",
+   "article": 23,
+   "kind": "loose"
+  },
+  {
+   "q": "I reinstalled my operating system and tried to push my work. The terminal refused the connection, saying it couldn't authenticate me with any key.",
+   "article": 23,
+   "kind": "story"
+  },
+  {
+   "q": "Can I recover a forgotten passphrase for my SSH private key?",
+   "article": 24,
+   "kind": "direct"
+  },
+  {
+   "q": "forgot the phrase for my key",
+   "article": 24,
+   "kind": "loose"
+  },
+  {
+   "q": "My terminal is asking for the secret words I chose when I made my key two years ago. I've tried everything I can remember and none of them work.",
+   "article": 24,
+   "kind": "story"
+  },
+  {
+   "q": "How do I connect to GitHub with SSH when my network blocks port 22?",
+   "article": 25,
+   "kind": "direct"
+  },
+  {
+   "q": "ssh times out on office wifi",
+   "article": 25,
+   "kind": "loose"
+  },
+  {
+   "q": "At home I can push without trouble, but from the hotel network the connection just hangs until it gives up. I suspect their firewall only allows ordinary web traffic.",
+   "article": 25,
+   "kind": "story"
+  },
+  {
+   "q": "How do I create a new SSH key and load it into the agent on my computer?",
+   "article": 26,
+   "kind": "direct"
+  },
+  {
+   "q": "need a fresh key for new computer",
+   "article": 26,
+   "kind": "loose"
+  },
+  {
+   "q": "I just unboxed a laptop and want to push code without entering credentials each time. I have nothing in my .ssh folder yet.",
+   "article": 26,
+   "kind": "story"
+  },
+  {
+   "q": "How can I give a server SSH access to just one repository without using my personal key?",
+   "article": 27,
+   "kind": "direct"
+  },
+  {
+   "q": "server needs access to only one repo",
+   "article": 27,
+   "kind": "loose"
+  },
+  {
+   "q": "Our production box has to pull the code for a single project. I don't want it holding credentials that could reach everything I own.",
+   "article": 27,
+   "kind": "story"
+  },
+  {
+   "q": "What happens to my repository links if I change my GitHub username?",
+   "article": 28,
+   "kind": "direct"
+  },
+  {
+   "q": "can I rename my account?",
+   "article": 28,
+   "kind": "loose"
+  },
+  {
+   "q": "I picked a silly handle as a teenager and now I'm applying for jobs. I want something more professional without losing my projects.",
+   "article": 28,
+   "kind": "story"
+  },
+  {
+   "q": "How do I turn my personal user account into an organization account?",
+   "article": 29,
+   "kind": "direct"
+  },
+  {
+   "q": "make my account a team one?",
+   "article": 29,
+   "kind": "loose"
+  },
+  {
+   "q": "I made a login for my startup as if it were a person, and now five of us share it. We'd like that same account to become a proper company space with members.",
+   "article": 29,
+   "kind": "story"
+  },
+  {
+   "q": "How do I permanently delete my personal GitHub account?",
+   "article": 30,
+   "kind": "direct"
+  },
+  {
+   "q": "how do I close this for good?",
+   "article": 30,
+   "kind": "loose"
+  },
+  {
+   "q": "I've stopped programming and don't want my profile or code hosted anymore. I want everything tied to my login removed.",
+   "article": 30,
+   "kind": "story"
+  },
+  {
+   "q": "What is the recommended way to keep work and personal GitHub identities separate on one computer?",
+   "article": 31,
+   "kind": "direct"
+  },
+  {
+   "q": "work and personal on one laptop?",
+   "article": 31,
+   "kind": "loose"
+  },
+  {
+   "q": "My new employer gave me a second login, and my commits and pushes keep going out under the wrong one. I need a sensible setup for using both long term.",
+   "article": 31,
+   "kind": "story"
+  },
+  {
+   "q": "Can I combine two personal GitHub accounts into a single one?",
+   "article": 32,
+   "kind": "direct"
+  },
+  {
+   "q": "two accounts, want just one",
+   "article": 32,
+   "kind": "loose"
+  },
+  {
+   "q": "I discovered an old login from university that holds some projects. I'd like to move everything into my current one and retire the old one.",
+   "article": 32,
+   "kind": "story"
+  },
+  {
+   "q": "How do I free my email from an account I'm locked out of so I can use it elsewhere?",
+   "article": 33,
+   "kind": "direct"
+  },
+  {
+   "q": "email stuck on account I can't open",
+   "article": 33,
+   "kind": "loose"
+  },
+  {
+   "q": "I can't get past the second login step on my old account and have no backup codes. I want to start over, but the site says my address is already taken.",
+   "article": 33,
+   "kind": "story"
+  },
+  {
+   "q": "How do I add an additional email address to my GitHub account?",
+   "article": 34,
+   "kind": "direct"
+  },
+  {
+   "q": "can I attach another email?",
+   "article": 34,
+   "kind": "loose"
+  },
+  {
+   "q": "I want my university address listed alongside my personal one so I can qualify for student perks. I don't want to replace the one I already have.",
+   "article": 34,
+   "kind": "story"
+  },
+  {
+   "q": "How can I make GitHub reject pushes that would reveal my private email address?",
+   "article": 35,
+   "kind": "direct"
+  },
+  {
+   "q": "stop my address leaking when I push",
+   "article": 35,
+   "kind": "loose"
+  },
+  {
+   "q": "I turned on address privacy but worry an old laptop is still stamping my real one on commits. I'd like such uploads to be refused before they go public.",
+   "article": 35,
+   "kind": "story"
+  },
+  {
+   "q": "How do I change which email address is the main one on my account?",
+   "article": 36,
+   "kind": "direct"
+  },
+  {
+   "q": "swap my main email?",
+   "article": 36,
+   "kind": "loose"
+  },
+  {
+   "q": "I'm leaving my company and all notices currently go to my work inbox. I need my personal address, already on the account, to become the main one.",
+   "article": 36,
+   "kind": "story"
+  },
+  {
+   "q": "I forgot which username or email I registered with, so how can I find it?",
+   "article": 37,
+   "kind": "direct"
+  },
+  {
+   "q": "can't remember what I signed up with",
+   "article": 37,
+   "kind": "loose"
+  },
+  {
+   "q": "I haven't logged in for three years and the sign-in box has me stumped. I know I have an account because I still have an old clone on my disk.",
+   "article": 37,
+   "kind": "story"
+  },
+  {
+   "q": "How do I set a second address to receive password reset emails if I lose my primary one?",
+   "article": 38,
+   "kind": "direct"
+  },
+  {
+   "q": "fallback email for password resets?",
+   "article": 38,
+   "kind": "loose"
+  },
+  {
+   "q": "My only inbox got suspended for a week and I realised I'd have had no way to reset my password. I want another address that can receive those messages.",
+   "article": 38,
+   "kind": "story"
+  },
+  {
+   "q": "How do I configure which email address appears on my Git commits?",
+   "article": 39,
+   "kind": "direct"
+  },
+  {
+   "q": "commits show the wrong email",
+   "article": 39,
+   "kind": "loose"
+  },
+  {
+   "q": "I looked at my project history and saw my old school address on every change I made today. I want future ones to carry a different address.",
+   "article": 39,
+   "kind": "story"
+  },
+  {
+   "q": "Why am I not receiving the email to verify my address on GitHub?",
+   "article": 40,
+   "kind": "direct"
+  },
+  {
+   "q": "confirmation email never arrives",
+   "article": 40,
+   "kind": "loose"
+  },
+  {
+   "q": "I signed up an hour ago and have been refreshing my inbox and spam folder ever since. The message with the confirm link just isn't showing up.",
+   "article": 40,
+   "kind": "story"
+  },
+  {
+   "q": "How do I control whether private repository activity and achievement badges show on my profile?",
+   "article": 41,
+   "kind": "direct"
+  },
+  {
+   "q": "hide those badges or private stuff?",
+   "article": 41,
+   "kind": "loose"
+  },
+  {
+   "q": "Visitors see only a few green squares although I code all day in closed company projects. I'd like that work counted publicly without revealing what it is.",
+   "article": 41,
+   "kind": "story"
+  },
+  {
+   "q": "Why aren't my recent commits showing up on my contribution graph?",
+   "article": 42,
+   "kind": "direct"
+  },
+  {
+   "q": "my green squares are missing",
+   "article": 42,
+   "kind": "loose"
+  },
+  {
+   "q": "I pushed a dozen changes to a side branch of a fork yesterday. My activity calendar still looks completely empty for that day.",
+   "article": 42,
+   "kind": "story"
+  },
+  {
+   "q": "How do I create a README that displays at the top of my profile page?",
+   "article": 43,
+   "kind": "direct"
+  },
+  {
+   "q": "how to add an intro on my page?",
+   "article": 43,
+   "kind": "loose"
+  },
+  {
+   "q": "I saw someone's page with a nice welcome message and a list of their skills above their projects. I want something like that on mine.",
+   "article": 43,
+   "kind": "story"
+  },
+  {
+   "q": "How do I choose which repositories are featured at the top of my profile?",
+   "article": 44,
+   "kind": "direct"
+  },
+  {
+   "q": "show my best projects first?",
+   "article": 44,
+   "kind": "loose"
+  },
+  {
+   "q": "Recruiters visiting my page see some abandoned experiments before my serious work. I want to hand-pick what appears up there.",
+   "article": 44,
+   "kind": "story"
+  },
+  {
+   "q": "How do I make my profile private so others can't see my activity?",
+   "article": 45,
+   "kind": "direct"
+  },
+  {
+   "q": "don't want strangers seeing my activity",
+   "article": 45,
+   "kind": "loose"
+  },
+  {
+   "q": "Someone has been browsing my page and commenting on when I code and who I follow. I want to hide that information from visitors.",
+   "article": 45,
+   "kind": "story"
+  },
+  {
+   "q": "How do I show or hide my organization membership on my profile?",
+   "article": 46,
+   "kind": "direct"
+  },
+  {
+   "q": "company logo not showing on my page",
+   "article": 46,
+   "kind": "loose"
+  },
+  {
+   "q": "I joined my employer's group on GitHub, but visitors can't tell I belong to it. I want that affiliation visible to everyone.",
+   "article": 46,
+   "kind": "story"
+  },
+  {
+   "q": "How can I leave an organization that I'm a member of?",
+   "article": 47,
+   "kind": "direct"
+  },
+  {
+   "q": "how do I quit a team?",
+   "article": 47,
+   "kind": "loose"
+  },
+  {
+   "q": "I finished a volunteer project months ago but still get its notifications and appear on its roster. I want out without waiting for an admin.",
+   "article": 47,
+   "kind": "story"
+  }
+ ],
+ "uncovered": [
+  {
+   "q": "Why does my scheduled GitHub Actions workflow run hours late or sometimes not at all?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I share a cache between workflows running on different branches?",
+   "kind": "near"
+  },
+  {
+   "q": "Actions minutes gone already?",
+   "kind": "near"
+  },
+  {
+   "q": "I added a secret to my repository, but my workflow sees an empty value when a pull request comes from a fork. How can I let those checks run safely?",
+   "kind": "near"
+  },
+  {
+   "q": "Can I rerun just one job in a matrix?",
+   "kind": "near"
+  },
+  {
+   "q": "Our self-hosted runner shows as idle, but jobs stay queued forever. We've already restarted the machine twice and checked that the labels look right.",
+   "kind": "near"
+  },
+  {
+   "q": "How do I set up a custom domain with HTTPS for my GitHub Pages site?",
+   "kind": "near"
+  },
+  {
+   "q": "Pages site shows 404",
+   "kind": "near"
+  },
+  {
+   "q": "I pushed changes to my Pages site an hour ago and the deployment shows green. Visitors still see the old version, even after refreshing.",
+   "kind": "near"
+  },
+  {
+   "q": "Can I publish a GitHub Pages site from a private repository on the free plan?",
+   "kind": "near"
+  },
+  {
+   "q": "How can I change the default machine type for new Codespaces in my repository?",
+   "kind": "near"
+  },
+  {
+   "q": "Codespace stuck on building",
+   "kind": "near"
+  },
+  {
+   "q": "I left my codespace alone over the holidays and now I can't find it. Is there any way to get back the uncommitted work that was in it?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I forward a port from a codespace and make it visible to my teammate?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I stop Copilot from suggesting code in certain files or folders?",
+   "kind": "near"
+  },
+  {
+   "q": "Copilot suggestions stopped showing",
+   "kind": "near"
+  },
+  {
+   "q": "My company gave me a Copilot seat, but VS Code still says I need a subscription. I also pay for Copilot myself and don't want to be charged twice.",
+   "kind": "near"
+  },
+  {
+   "q": "Which models can I choose in Copilot Chat, and do some use up my quota faster?",
+   "kind": "near"
+  },
+  {
+   "q": "Can Copilot review my pull requests automatically?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I publish a Docker image to the GitHub Container Registry from a workflow?",
+   "kind": "near"
+  },
+  {
+   "q": "npm install 403 from GitHub Packages",
+   "kind": "near"
+  },
+  {
+   "q": "We renamed our repository and now the container package is still linked to the old one. How do we connect it to the right repository without republishing every version?",
+   "kind": "near"
+  },
+  {
+   "q": "Can I restore a package version I deleted by mistake?",
+   "kind": "near"
+  },
+  {
+   "q": "How much does package storage cost once I go over the free limit?",
+   "kind": "near"
+  },
+  {
+   "q": "Why was I charged twice for my Team plan this month?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I download a receipt for last year's payments?",
+   "kind": "near"
+  },
+  {
+   "q": "Our company card expired and the organization's payment failed. How do we update the card before anything gets locked?",
+   "kind": "near"
+  },
+  {
+   "q": "Actions minutes bill too high",
+   "kind": "near"
+  },
+  {
+   "q": "How do I set a spending limit for Codespaces?",
+   "kind": "near"
+  },
+  {
+   "q": "Can I transfer an issue to another repository?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I create a template so bug reports include steps to reproduce?",
+   "kind": "near"
+  },
+  {
+   "q": "close issue automatically not working",
+   "kind": "near"
+  },
+  {
+   "q": "I accidentally deleted an important issue from our project. Is there any way to get it back?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I change the base branch of an open pull request?",
+   "kind": "near"
+  },
+  {
+   "q": "review button greyed out",
+   "kind": "near"
+  },
+  {
+   "q": "I opened a pull request as a draft last week. Now it's finished, but I can't figure out how to ask my teammates to look at it.",
+   "kind": "near"
+  },
+  {
+   "q": "What's the difference between squash merging and rebase merging?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I resolve a merge conflict in the browser?",
+   "kind": "near"
+  },
+  {
+   "q": "We merged a feature into main and it broke production. How can we undo that merge without losing everyone else's later commits?",
+   "kind": "near"
+  },
+  {
+   "q": "merge button blocked, why?",
+   "kind": "near"
+  },
+  {
+   "q": "How do I attach compiled binaries to a release?",
+   "kind": "near"
+  },
+  {
+   "q": "Can release notes be generated automatically from merged pull requests?",
+   "kind": "near"
+  },
+  {
+   "q": "file too big to push",
+   "kind": "near"
+  },
+  {
+   "q": "I committed a 300 MB video and now every push gets rejected. Deleting the file in a new commit didn't help at all.",
+   "kind": "near"
+  },
+  {
+   "q": "Git LFS bandwidth exceeded",
+   "kind": "near"
+  },
+  {
+   "q": "How do I search for code across all repositories in my organization?",
+   "kind": "near"
+  },
+  {
+   "q": "search can't find my file",
+   "kind": "near"
+  },
+  {
+   "q": "Our team wrote lots of pages in the repository wiki. We want to clone it and edit the pages locally, but I don't know how.",
+   "kind": "near"
+  },
+  {
+   "q": "how long do I boil an egg",
+   "kind": "far"
+  },
+  {
+   "q": "best pizza near me",
+   "kind": "far"
+  },
+  {
+   "q": "can you write me a poem about autumn leaves for my grandma's birthday?",
+   "kind": "far"
+  },
+  {
+   "q": "help with my homework",
+   "kind": "far"
+  },
+  {
+   "q": "What's 15% of 80? I need it for a math worksheet due tomorrow.",
+   "kind": "far"
+  },
+  {
+   "q": "cheap flights to Lisbon",
+   "kind": "far"
+  },
+  {
+   "q": "I've had a headache for three days and nothing helps. Should I be worried?",
+   "kind": "far"
+  },
+  {
+   "q": "who won yesterday?",
+   "kind": "far"
+  },
+  {
+   "q": "Do I need a visa to visit Japan? We're going in April for the cherry blossoms.",
+   "kind": "far"
+  },
+  {
+   "q": "substitute for buttermilk",
+   "kind": "far"
+  },
+  {
+   "q": "explain photosynthesis like I'm ten",
+   "kind": "far"
+  },
+  {
+   "q": "my knee hurts after running, any stretches you'd recommend?",
+   "kind": "far"
+  },
+  {
+   "q": "write a haiku",
+   "kind": "far"
+  },
+  {
+   "q": "What should I pack for a week in Iceland in February?",
+   "kind": "far"
+  },
+  {
+   "q": "is coffee bad",
+   "kind": "far"
+  },
+  {
+   "q": "I'm making risotto and it's still crunchy after 30 minutes. What did I do wrong?",
+   "kind": "far"
+  },
+  {
+   "q": "when did Rome fall",
+   "kind": "far"
+  },
+  {
+   "q": "Can you check my essay introduction? It's about the causes of the First World War.",
+   "kind": "far"
+  },
+  {
+   "q": "how to sleep better",
+   "kind": "far"
+  },
+  {
+   "q": "offside rule explained please",
+   "kind": "far"
+  },
+  {
+   "q": "Give me a training plan for my first 10k. I can currently run about two miles without stopping.",
+   "kind": "far"
+  },
+  {
+   "q": "rhymes with orange",
+   "kind": "far"
+  },
+  {
+   "q": "vegetarian dinner ideas for tonight",
+   "kind": "far"
+  },
+  {
+   "q": "My toddler has a fever of 38.5, what should I do?",
+   "kind": "far"
+  },
+  {
+   "q": "where's my debit card",
+   "kind": "far"
+  },
+  {
+   "q": "cancel my flight",
+   "kind": "far"
+  },
+  {
+   "q": "I was charged twice for my Netflix subscription this month, can you refund one of them?",
+   "kind": "far"
+  },
+  {
+   "q": "my phone has no signal",
+   "kind": "far"
+  },
+  {
+   "q": "Can I change the seat on my booking to an aisle one? The reference is in the confirmation email but I can't find it.",
+   "kind": "far"
+  },
+  {
+   "q": "track my parcel",
+   "kind": "far"
+  },
+  {
+   "q": "How do I return a pair of shoes I bought in your store last week?",
+   "kind": "far"
+  },
+  {
+   "q": "reset online banking password",
+   "kind": "far"
+  },
+  {
+   "q": "My data ran out after three days and I'm on the unlimited plan. What gives?",
+   "kind": "far"
+  },
+  {
+   "q": "is flight BA282 delayed",
+   "kind": "far"
+  },
+  {
+   "q": "The sofa I ordered arrived with a torn cushion and one leg missing. I need a replacement before New Year's Eve.",
+   "kind": "far"
+  },
+  {
+   "q": "unfreeze my card",
+   "kind": "far"
+  },
+  {
+   "q": "Why does my TV say too many devices are streaming? It's only me watching.",
+   "kind": "far"
+  },
+  {
+   "q": "I want to port my number to another carrier, what code do I need?",
+   "kind": "far"
+  },
+  {
+   "q": "lost my luggage",
+   "kind": "far"
+  },
+  {
+   "q": "Do you have the air fryer from your Christmas ad in stock at the Leeds branch?",
+   "kind": "far"
+  },
+  {
+   "q": "what's my balance",
+   "kind": "far"
+  },
+  {
+   "q": "My direct debit for the mortgage bounced even though there was money in the account. Will this affect my credit score?",
+   "kind": "far"
+  },
+  {
+   "q": "gift card not working",
+   "kind": "far"
+  },
+  {
+   "q": "Can I add a second checked bag to my trip to Lisbon, and how much will it cost?",
+   "kind": "far"
+  },
+  {
+   "q": "cancel gym membership",
+   "kind": "far"
+  },
+  {
+   "q": "The broadband engineer never showed up and I took the whole day off work for it. I'd like compensation.",
+   "kind": "far"
+  },
+  {
+   "q": "where is my pizza",
+   "kind": "far"
+  },
+  {
+   "q": "Hi, my hotel booking shows the wrong dates, can you move it to the 4th through the 6th of January?",
+   "kind": "far"
+  }
+ ]
+}

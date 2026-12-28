@@ -1,0 +1,12 @@
+{
+  "name": "match-bar",
+  "version": "0.1.0",
+  "description": "Which match bar fits your embedding model?",
+  "type": "module",
+  "bin": { "match-bar": "match-bar.mjs" },
+  "files": ["match-bar.mjs", "data"],
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "author": "Roman Pryvrotskyi",
+  "repository": "github:chainwright/match-bar"
+}
